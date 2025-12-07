@@ -1,0 +1,38 @@
+[
+    {
+        "footballEquipment": "Helmet",
+        "price": "250.99",
+        "sku": "1234567890123",
+        "description": "Black Super Duper Helmet"
+    },
+    {
+        "footballEquipment": "Shoulder Pads",
+        "price": "219.99",
+        "sku": "2468024680246",
+        "description": "Awesome Skill Shoulder Pad"
+    },
+    {
+        "footballEquipment": "Mouthguard",
+        "price": "10",
+        "sku": "1357913579135",
+        "description": "Lipp Red MouthGuard"
+    },
+    {
+        "footballEquipment": "Cleats",
+        "price": "150.99",
+        "sku": "4567814521563",
+        "description": "White Nike Super Cleats"
+    },
+    {
+        "footballEquipment": "Padded Pants",
+        "price": "44.99",
+        "sku": "1254215463214",
+        "description": "Cool Padded Pants"
+    },
+    {
+        "footballEquipment": "Gloves",
+        "price": "50",
+        "sku": "8987785412034",
+        "description": "Baby Blue Sticky Gloves"
+    }
+]
